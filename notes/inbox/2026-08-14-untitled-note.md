@@ -1,5 +1,5 @@
 ---
-title: "Untitled note"
+title: "Aiman"
 tags: []
 date: 2026-08-14
 folder: inbox
